@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+chroma_db/
+*.sqlite3
+wandb/
+.DS_Store
